@@ -9,8 +9,10 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@pdftron/pdfnet-node": "^11.4.0",
+    "@pdftron/webviewer": "^11.4.0",
+    "next": "15.3.0",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "next": "15.3.0"
+    "react-dom": "^19.0.0"
   }
 }
